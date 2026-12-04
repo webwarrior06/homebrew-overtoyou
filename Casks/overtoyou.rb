@@ -7,19 +7,19 @@ cask "overtoyou" do
   desc "Hand the steps your coding agent cannot do to your phone"
   homepage "https://github.com/webwarrior06/overtoyou-releases"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "OverToYou.app"
   binary "#{appdir}/OverToYou.app/Contents/Helpers/overtoyou"
 
   uninstall quit: [
-    "com.nutiverse.overtoyou.host",
     "com.nutiverse.loopmein.host",
+    "com.nutiverse.overtoyou.host",
   ]
 
   zap trash: [
-    "~/Library/Application Support/OverToYou",
     "~/Library/Application Support/Google/Chrome/NativeMessagingHosts/com.nutiverse.overtoyou.json",
+    "~/Library/Application Support/OverToYou",
     "~/Library/Preferences/com.nutiverse.overtoyou.host.plist",
   ]
 
