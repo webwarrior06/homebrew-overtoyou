@@ -1,6 +1,6 @@
 cask "overtoyou" do
-  version "1.4.1"
-  sha256 "2951cdf830f1cfa9141c3a25f37b2ffbc2a82eaa12d5ecce8a89741ebfa4a7bb"
+  version "1.4.2"
+  sha256 "6c444c681243643517f59e92bfd8a941035843636d9d0519d76331b6238b9217"
 
   url "https://github.com/webwarrior06/overtoyou-releases/releases/download/v#{version}/OverToYou-#{version}.dmg"
   name "Over to You"
